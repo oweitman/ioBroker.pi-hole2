@@ -2,6 +2,12 @@
     "i18n": true,
     "type": "panel",
     "items": {
+        "connectionHeader": {
+            "type": "header",
+            "text": "connection settings",
+            "size": 2,
+            "newLine": true
+        },
         "address": {
             "type": "text",
             "label": "address",
@@ -22,42 +28,16 @@
             "lg": 4,
             "xl": 4
         },
+        "dataHeader": {
+            "type": "header",
+            "text": "data retrieval",
+            "size": 2,
+            "newLine": true
+        },
         "enabledetailedsummary": {
             "type": "checkbox",
             "label": "enabledetailedsummary",
             "newLine": true,
-            "xs": 12,
-            "sm": 12,
-            "md": 6,
-            "lg": 4,
-            "xl": 4
-        },
-        "enabledetailedversion": {
-            "type": "checkbox",
-            "label": "enabledetailedversion",
-            "newLine": true,
-            "xs": 12,
-            "sm": 12,
-            "md": 6,
-            "lg": 4,
-            "xl": 4
-        },
-        "enableClientDomainStats": {
-            "type": "checkbox",
-            "label": "enable client domain statistics",
-            "newLine": true,
-            "default": true,
-            "xs": 12,
-            "sm": 12,
-            "md": 6,
-            "lg": 4,
-            "xl": 4
-        },
-        "deleteInactiveClients": {
-            "type": "checkbox",
-            "label": "delete inactive clients",
-            "newLine": true,
-            "default": false,
             "xs": 12,
             "sm": 12,
             "md": 6,
@@ -116,6 +96,16 @@
             "lg": 4,
             "xl": 4
         },
+        "enabledetailedversion": {
+            "type": "checkbox",
+            "label": "enabledetailedversion",
+            "newLine": true,
+            "xs": 12,
+            "sm": 12,
+            "md": 6,
+            "lg": 4,
+            "xl": 4
+        },
         "refreshVersion": {
             "type": "number",
             "label": "refresh Version (seconds)",
@@ -123,6 +113,35 @@
             "min": 1,
             "max": 86400,
             "default": 120,
+            "xs": 12,
+            "sm": 12,
+            "md": 6,
+            "lg": 4,
+            "xl": 4
+        },
+        "clientsHeader": {
+            "type": "header",
+            "text": "per-client domain statistics",
+            "size": 2,
+            "newLine": true
+        },
+        "enableClientDomainStats": {
+            "type": "checkbox",
+            "label": "enable client domain statistics",
+            "newLine": true,
+            "default": true,
+            "xs": 12,
+            "sm": 12,
+            "md": 6,
+            "lg": 4,
+            "xl": 4
+        },
+        "deleteInactiveClients": {
+            "type": "checkbox",
+            "label": "delete inactive clients",
+            "disabled": "!native.enableClientDomainStats",
+            "newLine": true,
+            "default": false,
             "xs": 12,
             "sm": 12,
             "md": 6,

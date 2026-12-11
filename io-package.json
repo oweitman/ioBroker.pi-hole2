@@ -121,12 +121,8 @@
       "uk": "Керуйте встановленням PI-лунки",
       "zh-cn": "管理PI孔安装"
     },
-    "authors": [
-      "oweitman <oweitman@gmx.de>"
-    ],
-    "keywords": [
-      "pi-hole2"
-    ],
+    "authors": ["oweitman <oweitman@gmx.de>"],
+    "keywords": ["pi-hole2"],
     "licenseInformation": {
       "type": "free",
       "license": "MIT"
@@ -156,14 +152,12 @@
       {
         "admin": ">=7.6.17"
       }
-    ]
+    ],
+    "declareUsedResources": false
   },
-  "encryptedNative": [
-    "password"
-  ],
-  "protectedNative": [
-    "password"
-  ],
+  "encryptedNative": ["password"],
+  "protectedNative": ["password"],
+
   "native": {
     "address": "http://pi.hole",
     "password": "",

@@ -1,4 +1,7 @@
 {
+    "connection settings": "Подключение",
+    "data retrieval": "Получение данных",
+    "per-client domain statistics": "Статистика доменов по клиентам",
     "address": "Адрес",
     "password": "Пароль",
     "refresh Summary (seconds)": "обновить резюме (секунды)",

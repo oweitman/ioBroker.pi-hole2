@@ -1,4 +1,7 @@
 {
+    "connection settings": "Conexión",
+    "data retrieval": "Obtención de datos",
+    "per-client domain statistics": "Estadísticas de dominios por cliente",
     "address": "DIRECCIÓN",
     "password": "Contraseña",
     "refresh Summary (seconds)": "Resumen de actualización (segundos)",

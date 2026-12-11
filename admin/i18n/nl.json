@@ -1,4 +1,7 @@
 {
+    "connection settings": "Verbinding",
+    "data retrieval": "Gegevens ophalen",
+    "per-client domain statistics": "Domeinstatistieken per client",
     "address": "Adres",
     "password": "Wachtwoord",
     "refresh Summary (seconds)": "Samenvatting vernieuwen (seconden)",

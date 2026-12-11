@@ -1,29 +1,29 @@
 {
-    "version": "0.2.0",
-    "configurations": [
-        {
-            "type": "node",
-            "request": "launch",
-            "name": "default Launch ioBroker Adapter ",
-            "skipFiles": ["<node_internals>/**"],
-            "args": ["--debug", "0"],
-            "program": "node_modules/iobroker.pi-hole2/main.js",
-            "cwd": "${workspaceFolder}/.dev-server/default",
-            "stopOnEntry": false,
-            "sourceMaps": true,
-            "console": "internalConsole",
-            "outputCapture": "std",
-            "resolveSourceMapLocations": ["${workspaceFolder}/**", "**/node_modules/**"]
-        },
-        {
-            "name": "repochecker local",
-            "program": "../iobroker.repochecker/index.js",
-            "args": ["https://github.com/oweitman/ioBroker.pi-hole2", "--local"],
-            "request": "launch",
-            "stopOnEntry": false,
-            "skipFiles": ["<node_internals>/**"],
-            "type": "node"
-        }
-    ]
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "default Launch ioBroker Adapter ",
+      "skipFiles": ["<node_internals>/**"],
+      "args": ["--debug", "0"],
+      "program": "node_modules/iobroker.pi-hole2/main.js",
+      "cwd": "${workspaceFolder}/.dev-server/default",
+      "stopOnEntry": false,
+      "sourceMaps": true,
+      "console": "internalConsole",
+      "outputCapture": "std",
+      "resolveSourceMapLocations": ["${workspaceFolder}/**", "**/node_modules/**"]
+    },
+    {
+      "name": "repochecker local",
+      "program": "../iobroker.repochecker/index.js",
+      "args": ["https://github.com/oweitman/ioBroker.pi-hole2", "--local", "--env", "../iobroker.env"],
+      "request": "launch",
+      "stopOnEntry": false,
+      "skipFiles": ["<node_internals>/**"],
+      "type": "node"
+    }
+  ]
 }
 //node --inspect-brk=localhost:9229 .\node_modules\iobroker.skiinfo\main.js

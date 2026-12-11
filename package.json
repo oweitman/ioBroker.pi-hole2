@@ -37,8 +37,8 @@
     "@alcalzone/release-script-plugin-manual-review": "^5.2.0",
     "@iobroker/adapter-dev": "^1.5.0",
     "@iobroker/eslint-config": "^2.3.4",
-    "@iobroker/testing": "^5.3.0",
-    "@tsconfig/node22": "^22.0.5",
+    "@iobroker/testing": "^6.3.4",
+    "@tsconfig/node22": "^22.0.8",
     "@types/node": "^22.20.1",
     "nyc": "^18.0.0",
     "typescript": "~6.0.3"
@@ -63,7 +63,12 @@
     "lint": "eslint -c eslint.config.mjs .",
     "repochecker": "npx @iobroker/repochecker https://github.com/oweitman/ioBroker.pi-hole2 --local --noinfo",
     "translate": "translate-adapter",
-    "release": "release-script --all"
+    "release": "release-script --all",
+    "npm": "npm i",
+    "dev:upload": "dev-server upload",
+    "dev:run": "dev-server run",
+    "dev:watch": "dev-server watch --noStart",
+    "dev:update": "dev-server update"
   },
   "bugs": {
     "url": "https://github.com/oweitman/ioBroker.pi-hole2/issues"

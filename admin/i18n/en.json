@@ -1,4 +1,7 @@
 {
+  "connection settings": "Connection",
+  "data retrieval": "Data retrieval",
+  "per-client domain statistics": "Per-client domain statistics",
   "address": "Address",
   "password": "Password",
   "enabledetailedsummary": "Detailed data Summary",

@@ -1,4 +1,7 @@
 {
+    "connection settings": "连接",
+    "data retrieval": "数据获取",
+    "per-client domain statistics": "每个客户端的域统计",
     "address": "地址",
     "password": "密码",
     "refresh Summary (seconds)": "刷新摘要（秒）",
