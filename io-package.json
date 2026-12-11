@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "pi-hole2",
-    "version": "1.5.0",
+    "version": "2.0.0",
     "news": {
+      "2.0.0": {
+        "en": "add declareUsedResources=false\nupdate packages\noptimize admin config\nrepochecker fix",
+        "de": "add declareUsedResources=False\nPakete updaten\nAdmin Config optimieren\nRepochecker Fix",
+        "ru": "добавить declareUsedresources=false\nпакеты обновлений\nоптимизировать конфигурацию администратора\nисправление repochecker",
+        "pt": "add declareUsedResources=false\natualizar pacotes\notimize o admin\nrepochecker fix",
+        "nl": "voeg declareUsedResources=false toe\npakketten bijwerken\nde beheerdersconfiguratie optimaliseren\nrepochecker repareren",
+        "fr": "add DeclarUsedResources=False\npacks de mise à jour\noptimize admin config\nrepochecker fix",
+        "it": "add declareUsedResources=false\nupdate pack\nottimizza admin config\nrepochecker fix",
+        "es": "añadir declareUsedResources=false\nactualizar paquetes\noptimizar admin config\nrepochecker fix",
+        "pl": "dodaj DeclareUsedResources=fałsz\naktualizuj pakiety\noptymalizuj konfigurację administratora\npoprawka repochecker",
+        "uk": "додати declareusedResources=Неправда\nоновлення пакетів\nоптимізувати конфігурацію адміністратора\nвиправлення репочекера",
+        "zh-cn": "添加声明使用资源=假\n更新软件包\n优化管理员配置\nrepochecker 修复"
+      },
       "1.5.0": {
         "en": "- Optional cleanup of clients if no update took place the previous day and QueriesTotal is 0.\n- Unnamed clients with IP addresses have been added. Only clients that have performed at least one DNS query during the day are added.",
         "de": "- Optionale Bereinigung der Clients, wenn am Vortag keine Aktualisierung stattgefunden hat und QueriesTotal 0 ist.\n- Unbenannte Clients mit IP-Adressen wurden hinzugefügt. Es werden nur Clients hinzugefügt, die im Laufe des Tages mindestens eine DNS-Abfrage durchgeführt haben.",
@@ -80,19 +93,6 @@
         "pl": "naprawić błędy\ndodać badanie i pokrycie\nulepszenie i zatwardzenie obsługi błędów",
         "uk": "виправлення помилок\nдодати тест і покриття\nполіпшення та затвердити обробку помилок",
         "zh-cn": "修补错误\n增加测试和覆盖范围\n改进和硬化错误处理"
-      },
-      "1.1.1": {
-        "en": "fix translation",
-        "de": "bersetzung",
-        "ru": "перевод",
-        "pt": "corrigir tradução",
-        "nl": "fix vertaling",
-        "fr": "corriger la traduction",
-        "it": "correzione della traduzione",
-        "es": "traducción",
-        "pl": "tłumaczenie",
-        "uk": "фіксувати переклад",
-        "zh-cn": "固定翻译"
       }
     },
     "titleLang": {
@@ -121,8 +121,12 @@
       "uk": "Керуйте встановленням PI-лунки",
       "zh-cn": "管理PI孔安装"
     },
-    "authors": ["oweitman <oweitman@gmx.de>"],
-    "keywords": ["pi-hole2"],
+    "authors": [
+      "oweitman <oweitman@gmx.de>"
+    ],
+    "keywords": [
+      "pi-hole2"
+    ],
     "licenseInformation": {
       "type": "free",
       "license": "MIT"
@@ -155,9 +159,12 @@
     ],
     "declareUsedResources": false
   },
-  "encryptedNative": ["password"],
-  "protectedNative": ["password"],
-
+  "encryptedNative": [
+    "password"
+  ],
+  "protectedNative": [
+    "password"
+  ],
   "native": {
     "address": "http://pi.hole",
     "password": "",
