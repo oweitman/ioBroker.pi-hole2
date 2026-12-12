@@ -1,9 +1,9 @@
 {
   "common": {
     "name": "pi-hole2",
-    "version": "2.0.0",
+    "version": "2.0.1",
     "news": {
-      "2.0.0": {
+      "2.0.1": {
         "en": "add declareUsedResources=false\nupdate packages\noptimize admin config\nrepochecker fix",
         "de": "add declareUsedResources=False\nPakete updaten\nAdmin Config optimieren\nRepochecker Fix",
         "ru": "добавить declareUsedresources=false\nпакеты обновлений\nоптимизировать конфигурацию администратора\nисправление repochecker",
